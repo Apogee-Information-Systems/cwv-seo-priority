@@ -13,14 +13,21 @@ Listed for [SEO.party](https://seo.party/) (community OpenSEO skills). Needs the
 
 ## Install
 
-Copy or clone this repository so your agent can load `SKILL.md` (Cursor, Claude Code, Codex, and other Agent Skills clients). On SEO.party, use the install command from the skill page once listed.
+From [SEO.party](https://seo.party/skills/apogee-information-systems/cwv-seo-priority), or:
+
+```bash
+gh skill install Apogee-Information-Systems/cwv-seo-priority cwv-seo-priority --agent cursor
+# or: npx skills add Apogee-Information-Systems/cwv-seo-priority
+```
+
+Pin a commit when you want a fixed revision (SEO.party shows the checked sha).
 
 ## Repository layout
 
 ```
-SKILL.md   # Agent instructions (this is the skill)
-README.md  # Human overview
-LICENSE    # MIT
+skills/cwv-seo-priority/SKILL.md   # Agent instructions
+README.md                          # Human overview
+LICENSE                            # MIT
 ```
 
 ## Licence
